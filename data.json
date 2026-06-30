@@ -1,0 +1,81 @@
+{
+    "meta": {
+        "title": "Undangan Pernikahan Daffa & Ayu",
+        "description": "Kami mengundang Anda untuk hadir di hari bahagia kami.",
+        "themeColor": "#BCAAA4"
+    },
+    "cover": {
+        "heroTitle": "Daffa & Ayu",
+        "heroSubtitle": "Undangan Pernikahan",
+        "dateLabel": "20 Desember 2026"
+    },
+    "couple": {
+        "groom": {
+            "name": "Daffa Albani",
+            "nickname": "Daffa",
+            "parents": "Putra dari Bpk. ... dan Ibu ..."
+        },
+        "bride": {
+            "name": "Ayu Lestari",
+            "nickname": "Ayu",
+            "parents": "Putri dari Bpk. ... dan Ibu ..."
+        }
+    },
+    "event": {
+        "date": "2026-12-20T09:00:00+07:00",
+        "akad": {
+            "time": "09:00 WIB",
+            "venue": "Masjid / Gedung ...",
+            "address": "Alamat lengkap acara akad"
+        },
+        "reception": {
+            "time": "11:00 WIB",
+            "venue": "Gedung ...",
+            "address": "Alamat lengkap resepsi"
+        }
+    },
+    "story": [
+        {
+            "year": "2023",
+            "text": "Awal bertemu dan mulai saling mengenal."
+        },
+        {
+            "year": "2024",
+            "text": "Menjalani hubungan dengan banyak momen berharga."
+        },
+        {
+            "year": "2026",
+            "text": "Memutuskan untuk melangkah ke jenjang pernikahan."
+        }
+    ],
+    "gallery": [
+        "assets/images/1.jpg",
+        "assets/images/2.jpg",
+        "assets/images/3.jpg"
+    ],
+    "rsvp": {
+        "enabled": true,
+        "contact": "0812xxxxxxx",
+        "message": "Konfirmasi kehadiran melalui WhatsApp"
+    },
+    "gift": {
+        "enabled": true,
+        "bank": [
+            {
+                "name": "BCA",
+                "accountName": "Daffa Albani",
+                "accountNumber": "1234567890"
+            }
+        ]
+    },
+    "music": {
+        "enabled": true,
+        "src": "assets/music.mp3"
+    },
+    "maps": {
+        "googleMapsUrl": "https://maps.google.com/?q=Surabaya"
+    },
+    "quotes": [
+        "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri agar kamu merasa tenteram kepadanya."
+    ]
+}

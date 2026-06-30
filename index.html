@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>Undangan Pernikahan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <div class="cover-container" id="coverWrapper">
+        <div class="curtain curtain-left"></div>
+        <div class="curtain curtain-right"></div>
+
+        <div class="cover-inner" id="coverContent">
+            <p class="eyebrow" id="coverSubtitle"></p>
+            <h1 id="heroTitle"></h1>
+            <p class="date" id="dateLabel"></p>
+            <p class="desc" id="metaDescription"></p>
+            <button class="btn primary-gold animate-pulse" id="openInvite">Buka Undangan</button>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg" />
+    </audio>
+
+    <header class="topbar">
+        <div class="topbar-inner">
+            <div class="brand">DAFFA <span>&</span> AYU</div>
+            <button class="music-btn" id="musicToggle">Audio: Off</button>
+        </div>
+    </header>
+
+    <main class="page" id="page">
+
+        <section class="hero section-card fade-in">
+            <p class="eyebrow">The Wedding Of</p>
+            <h2 id="pageTitle"></h2>
+            <p class="hero-desc" id="metaDescription2"></p>
+            <div class="countdown" id="countdown"></div>
+            <div class="hero-actions">
+                <a class="btn-hero-white" id="mapsLink" target="_blank" rel="noreferrer">Lihat Lokasi</a>
+                <a class="btn-hero-dark" id="waLink" target="_blank" rel="noreferrer">RSVP WhatsApp</a>
+            </div>
+        </section>
+
+        <section class="grid-asymmetric fade-in" id="couple">
+            <article class="card card-left">
+                <div class="initial-bg">D</div>
+                <p class="eyebrow">Mempelai Pria</p>
+                <h3 id="groomName"></h3>
+                <p class="parents" id="groomParents"></p>
+            </article>
+            <article class="card card-right">
+                <div class="initial-bg">A</div>
+                <p class="eyebrow">Mempelai Wanita</p>
+                <h3 id="brideName"></h3>
+                <p class="parents" id="brideParents"></p>
+            </article>
+        </section>
+
+        <section class="section fade-in" id="event">
+            <div class="section-head">
+                <h2>Waktu & Tempat</h2>
+            </div>
+            <div class="grid-2">
+                <article class="card-dark">
+                    <p class="eyebrow">Akad Nikah</p>
+                    <h3 id="akadTime"></h3>
+                    <p id="akadVenue" class="venue-title"></p>
+                    <p class="address-text" id="akadAddress"></p>
+                </article>
+                <article class="card-dark">
+                    <p class="eyebrow">Resepsi</p>
+                    <h3 id="receptionTime"></h3>
+                    <p id="receptionVenue" class="venue-title"></p>
+                    <p class="address-text" id="receptionAddress"></p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section fade-in" id="story">
+            <div class="section-head">
+                <h2>Cerita Kita</h2>
+            </div>
+            <div class="timeline-container" id="storyList"></div>
+        </section>
+
+        <section class="section fade-in" id="gallery">
+            <div class="section-head">
+                <h2>Galeri Kebahagiaan</h2>
+            </div>
+            <div class="gallery-premium" id="galleryGrid"></div>
+        </section>
+
+        <section class="grid-2 fade-in" id="gift">
+            <article class="card-matte">
+                <div class="section-head-left">
+                    <h2>Konfirmasi RSVP</h2>
+                </div>
+                <p id="rsvpMessage" class="parents-light" style="margin-bottom:32px;"></p>
+                <a class="btn primary-gold" id="waLink2" target="_blank" rel="noreferrer">Konfirmasi Kehadiran</a>
+            </article>
+            <article class="card-matte">
+                <div class="section-head-left">
+                    <h2 style="color:#fff;">Wedding Gift</h2>
+                </div>
+                <p class="parents-light" style="margin-bottom:20px;">Bagi Anda yang ingin memberikan tanda kasih, dapat
+                    melalui rekening berikut:</p>
+                <div id="giftList"></div>
+            </article>
+        </section>
+
+        <section class="section quote quote-premium fade-in">
+            <div class="quote-icon">“</div>
+            <p id="quoteText"></p>
+        </section>
+
+    </main>
+
+    <nav class="floating-nav">
+        <a href="#couple">Mempelai</a>
+        <a href="#event">Acara</a>
+        <a href="#story">Cerita</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#gift">Gift</a>
+    </nav>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
